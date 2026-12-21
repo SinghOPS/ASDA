@@ -51,7 +51,7 @@ jQuery updates #server-response in the browser
 | --- | --- |
 | `app.py` | Flask routes, API calls, data extraction, filtering, and result formatting |
 | `template/index.html` | Search form and jQuery AJAX request |
-| `static/style.css` | Styling for the page and form |
+| `static/styles.css` | Styling for the page and form |
 | `Examples/example.json` | Sample ProPublica organization and filing response |
 | `Examples/extract.py` | Example script for reading fields from `example.json` |
 | `completeEIN.csv` | EIN reference data |
